@@ -89,6 +89,7 @@ export interface SocialLink {
   platform: string;
   url: string;
   label: string;
+  ariaLabel?: string;
 }
 
 export interface ServiceItem {

@@ -86,7 +86,7 @@ export function Footer() {
               {brandName}
               <span className="serif-accent text-[var(--accent)]">.</span>
             </p>
-            <p className="mt-1 font-mono text-xs text-[var(--ink-faint)]">
+            <p className="mt-1 font-mono   text-xs text-[var(--ink-faint)]">
               {PROFILE.title} &middot; {PROFILE.location} &middot; &copy;{' '}
               {currentYear}
             </p>
@@ -105,18 +105,22 @@ export function Footer() {
           </nav>
 
           {SOCIAL_LINKS.length > 0 && (
-            <div className="flex items-center gap-4">
-              {SOCIAL_LINKS.map((link) => (
-                <a
-                  key={link.platform}
-                  href={link.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="link-underline font-mono text-xs text-[var(--ink-muted)] hover:text-[var(--accent)]"
-                >
-                  {link.label}
-                </a>
-              ))}
+            <div className="flex flex-wrap items-center gap-4">
+              {SOCIAL_LINKS.map((link) => {
+                const isExternal = !link.url.startsWith('mailto:');
+                return (
+                  <a
+                    key={link.platform}
+                    href={link.url}
+                    target={isExternal ? '_blank' : undefined}
+                    rel={isExternal ? 'noopener noreferrer' : undefined}
+                    aria-label={link.ariaLabel ?? link.label}
+                    className="link-underline font-mono text-xs text-[var(--ink-muted)] hover:text-[var(--accent)]"
+                  >
+                    {link.label}
+                  </a>
+                );
+              })}
             </div>
           )}
         </div>
