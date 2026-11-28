@@ -25,17 +25,17 @@ export function Navbar() {
           <div className="glass flex h-14 items-center justify-between rounded-full px-3 shadow-[var(--shadow-sm)] sm:px-5">
             <Link
               to="/"
-              className="group inline-flex items-center gap-2.5 font-display text-base font-bold tracking-tight text-[var(--ink)]"
+              aria-label={`${brandName} — Home`}
+              className="group inline-flex shrink-0 items-center gap-2.5 text-[var(--ink)] transition-opacity duration-200 hover:opacity-90 sm:gap-3"
             >
-              <span
+              <img
+                src="/images/favicon.png.ico"
+                alt=""
                 aria-hidden="true"
-                className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[var(--ink)] font-display text-xs font-extrabold text-[var(--bg)] transition-colors duration-200 group-hover:bg-[var(--accent)] group-hover:text-white"
-              >
-                {brandName[0]}
-              </span>
-              <span>
+                className="h-7 w-7 shrink-0 object-contain sm:h-8 sm:w-8"
+              />
+              <span className="font-sans text-xs font-bold tracking-[0.08em] whitespace-nowrap uppercase sm:text-sm">
                 {brandName}
-                <span className="serif-accent text-[var(--accent)]">.</span>
               </span>
             </Link>
 

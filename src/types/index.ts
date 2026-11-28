@@ -55,18 +55,27 @@ export interface Project {
   displayOrder: number;
 }
 
-export type SkillLevel =
-  | 'working-knowledge'
-  | 'project-experience'
-  | 'currently-learning';
+export type LearningStatus =
+  | 'Completed'
+  | 'Proficient'
+  | 'Applying in Projects'
+  | 'Practicing'
+  | 'Learning'
+  | 'Just Started';
 
 export interface Skill {
   id: string;
   name: string;
   category: string;
-  level: SkillLevel;
+  learningProgress: number | null;
+  status: LearningStatus;
   relatedProjectIds?: string[];
   icon?: string;
+}
+
+export interface AiTool {
+  id: string;
+  name: string;
 }
 
 export interface Education {
