@@ -44,16 +44,22 @@ function WhatsAppIcon() {
   );
 }
 
-function getPlatformIcon(platform: string) {
+export function SocialPlatformIcon({
+  platform,
+  className = 'h-4 w-4',
+}: {
+  platform: string;
+  className?: string;
+}) {
   const normalized = platform.toLowerCase();
   if (normalized === 'github') {
-    return <Github className="h-4 w-4" aria-hidden="true" />;
+    return <Github className={className} aria-hidden="true" />;
   }
   if (normalized === 'linkedin') {
-    return <Linkedin className="h-4 w-4" aria-hidden="true" />;
+    return <Linkedin className={className} aria-hidden="true" />;
   }
   if (normalized === 'facebook') {
-    return <Facebook className="h-4 w-4" aria-hidden="true" />;
+    return <Facebook className={className} aria-hidden="true" />;
   }
   if (normalized === 'x' || normalized === 'twitter') {
     return <XIcon />;
@@ -62,9 +68,9 @@ function getPlatformIcon(platform: string) {
     return <WhatsAppIcon />;
   }
   if (normalized === 'email' || normalized === 'mail') {
-    return <Mail className="h-4 w-4" aria-hidden="true" />;
+    return <Mail className={className} aria-hidden="true" />;
   }
-  return <ExternalLink className="h-4 w-4" aria-hidden="true" />;
+  return <ExternalLink className={className} aria-hidden="true" />;
 }
 
 export function SocialLinks({
@@ -93,7 +99,7 @@ export function SocialLinks({
               aria-label={link.ariaLabel ?? link.label}
               className="nudge inline-flex items-center gap-2 rounded-full border border-[var(--line-strong)] bg-[var(--surface)] px-3.5 py-1.5 font-mono text-xs font-medium text-[var(--ink-muted)] transition-[transform,color,border-color] duration-200 hover:-translate-y-0.5 hover:border-[var(--accent)] hover:text-[var(--accent)]"
             >
-              {getPlatformIcon(link.platform)}
+              <SocialPlatformIcon platform={link.platform} />
               <span>{link.label}</span>
               {isExternal && (
                 <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
