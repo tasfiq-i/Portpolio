@@ -90,9 +90,9 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                   type="button"
                   onClick={onClose}
                   aria-label="Close navigation menu"
-                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[var(--line-strong)] bg-[var(--surface-2)] text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--ink)]"
+                  className="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-[var(--r-sm)] border border-[var(--line-strong)] bg-[var(--surface-2)] text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--ink)]"
                 >
-                  <X className="h-4 w-4" aria-hidden="true" />
+                  <X className="h-5 w-5" aria-hidden="true" />
                 </button>
               </div>
 

@@ -3,7 +3,6 @@ import { useEffect } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import { DURATION, EASE_OUT } from '../../lib/motion';
 import { BackToTop } from './BackToTop';
-import { FloatingSocialBar } from './FloatingSocialBar';
 import { Footer } from './Footer';
 import { Navbar } from './Navbar';
 import { ScrollProgress } from './ScrollProgress';
@@ -37,7 +36,6 @@ export function MainLayout() {
         </m.div>
       </main>
       <Footer />
-      <FloatingSocialBar />
       <BackToTop />
     </div>
   );

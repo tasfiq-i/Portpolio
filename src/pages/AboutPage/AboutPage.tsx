@@ -26,21 +26,25 @@ export function AboutPage() {
               eyebrow="About"
               title="Developer background &"
               accent="focus."
-              subtitle="Draft summary subject to owner confirmation."
+              subtitle="Full-stack development with React, TypeScript, ASP.NET Core, and SQL Server."
             />
 
             <div className="mt-12 grid grid-cols-1 items-start gap-10 lg:grid-cols-12">
               {PROFILE.profileImage && (
                 <Reveal className="lg:col-span-4">
-                  <div className="max-w-xs overflow-hidden rounded-[var(--r-lg)] border border-[var(--line-strong)] bg-[var(--surface)] p-2 shadow-[var(--shadow-sm)]">
+                  <div className="relative max-w-xs overflow-hidden rounded-[var(--r-lg)] border border-[var(--line-strong)] bg-[var(--surface)] shadow-[var(--shadow-sm)]">
+                    <div
+                      aria-hidden="true"
+                      className="grid-bg pointer-events-none absolute inset-0 opacity-35"
+                    />
                     <img
-                      src={PROFILE.profileImage}
+                      src="/images/profile-hero-original.png"
                       alt={`${PROFILE.name} — ${PROFILE.title}`}
                       width={320}
                       height={400}
                       loading="lazy"
                       decoding="async"
-                      className="aspect-[4/5] w-full rounded-[var(--r-md)] object-cover"
+                      className="relative z-10 aspect-[4/4.5] w-full object-contain object-bottom pt-3"
                     />
                   </div>
                 </Reveal>

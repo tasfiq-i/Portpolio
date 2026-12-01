@@ -28,12 +28,12 @@ export function ContactPage() {
           <Reveal>
             <div className="flex flex-wrap items-center gap-3">
               {PROFILE.availability.openToJobs && (
-                <span className="inline-flex items-center gap-2 rounded-full border border-[var(--line-strong)] bg-[var(--surface)] px-3.5 py-1.5 font-mono text-xs text-[var(--ink-muted)]">
+                <span className="inline-flex items-center gap-2 rounded-[var(--r-sm)] border border-[var(--line-strong)] bg-[var(--surface)] px-3.5 py-1.5 font-mono text-xs text-[var(--ink-muted)]">
                   <span className="pulse-dot" aria-hidden="true" />
                   <span>Open to Full-Time / Junior Engineering Roles</span>
                 </span>
               )}
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--line-strong)] bg-[var(--surface)] px-3.5 py-1.5 font-mono text-xs text-[var(--ink-muted)]">
+              <span className="inline-flex items-center gap-1.5 rounded-[var(--r-sm)] border border-[var(--line-strong)] bg-[var(--surface)] px-3.5 py-1.5 font-mono text-xs text-[var(--ink-muted)]">
                 <MapPin
                   className="h-3.5 w-3.5 text-[var(--accent)]"
                   aria-hidden="true"
@@ -77,8 +77,8 @@ export function ContactPage() {
           </Reveal>
 
           <p className="font-mono text-xs text-[var(--ink-faint)]">
-            Version 1 is a static portfolio without a backend form handler. Only
-            verified direct contact methods are displayed.
+            Prefer direct email or LinkedIn for engineering opportunities and
+            project inquiries.
           </p>
         </div>
       </Container>

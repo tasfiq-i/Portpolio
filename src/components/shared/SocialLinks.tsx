@@ -97,7 +97,7 @@ export function SocialLinks({
               target={isExternal ? '_blank' : undefined}
               rel={isExternal ? 'noopener noreferrer' : undefined}
               aria-label={link.ariaLabel ?? link.label}
-              className="nudge inline-flex items-center gap-2 rounded-full border border-[var(--line-strong)] bg-[var(--surface)] px-3.5 py-1.5 font-mono text-xs font-medium text-[var(--ink-muted)] transition-[transform,color,border-color] duration-200 hover:-translate-y-0.5 hover:border-[var(--accent)] hover:text-[var(--accent)]"
+              className="nudge inline-flex min-h-11 items-center gap-2 rounded-[var(--r-sm)] border border-[var(--line-strong)] bg-[var(--surface)] px-3.5 py-2 font-mono text-xs font-medium text-[var(--ink-muted)] transition-[transform,color,border-color] duration-200 hover:-translate-y-0.5 hover:border-[var(--accent)] hover:text-[var(--accent)] sm:min-h-9 sm:py-1.5"
             >
               <SocialPlatformIcon platform={link.platform} />
               <span>{link.label}</span>

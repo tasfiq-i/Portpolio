@@ -16,7 +16,7 @@ const MARQUEE_ITEMS = [
 
 export function MarqueeSection() {
   return (
-    <div className="w-full overflow-hidden border-y border-[var(--line)] bg-[var(--surface)]/40 py-5 sm:py-7">
+    <div className="w-full overflow-hidden border-y border-[var(--line)] bg-[var(--surface)]/35 py-4 sm:py-5">
       <Marquee items={MARQUEE_ITEMS} speed={38} />
     </div>
   );

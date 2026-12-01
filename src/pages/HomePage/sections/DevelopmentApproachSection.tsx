@@ -33,7 +33,7 @@ const PRACTICES = [
 
 export function DevelopmentApproachSection() {
   return (
-    <section className="border-b border-[var(--line)] bg-[var(--surface)]/35 py-20 sm:py-28">
+    <section className="border-b border-[var(--line)] bg-[var(--surface)]/30 py-16 sm:py-24">
       <Container>
         <SectionHeading
           index="04"
@@ -43,30 +43,23 @@ export function DevelopmentApproachSection() {
           subtitle="Practical engineering habits paired with human-verified AI assistance."
         />
 
-        <Stagger className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2">
+        <Stagger className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2">
           {PRACTICES.map((item, index) => {
             const Icon = item.icon;
             return (
               <StaggerItem
                 key={item.title}
-                className="group relative overflow-hidden rounded-[var(--r-lg)] border border-[var(--line-strong)] bg-[var(--surface)] p-6 transition-[transform,border-color] duration-200 hover:-translate-y-1 hover:border-[var(--accent)]/50 sm:p-7"
+                className="group relative overflow-hidden rounded-[var(--r-lg)] border border-[var(--line-strong)] bg-[var(--surface)] p-6 transition-[transform,border-color] duration-200 hover:-translate-y-0.5 hover:border-[var(--accent)]/50 sm:p-7"
               >
-                <span
-                  aria-hidden="true"
-                  className="pointer-events-none absolute -top-2 right-5 select-none font-display text-6xl font-extrabold text-[var(--accent)] opacity-[0.08] transition-opacity group-hover:opacity-[0.16]"
-                >
-                  {formatIndex(index + 1)}
-                </span>
-
                 <div className="flex items-start gap-4">
-                  <div className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-[var(--r-sm)] border border-[var(--accent)]/30 bg-[var(--accent)]/10 text-[var(--accent)]">
+                  <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[var(--r-sm)] border border-[var(--line-strong)] bg-[var(--surface-2)] text-[var(--accent)]">
                     <Icon className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <div>
                     <p className="eyebrow text-[var(--accent)]">
                       Step {formatIndex(index + 1)}
                     </p>
-                    <h3 className="mt-1 font-display text-lg font-bold text-[var(--ink)]">
+                    <h3 className="mt-1.5 font-display text-lg font-bold text-[var(--ink)]">
                       {item.title}
                     </h3>
                     <p className="mt-2 text-sm leading-relaxed text-[var(--ink-muted)] sm:text-base">

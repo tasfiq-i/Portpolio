@@ -47,34 +47,22 @@ export function ProjectDetailsPage() {
           <span>Back to Projects</span>
         </Link>
 
-        {/* Accent-tinted case-study hero banner */}
+        {/* Clean case-study hero banner */}
         <header
           style={{ '--card-accent': categoryMeta.accent } as CSSProperties}
-          className="relative isolate mt-6 overflow-hidden rounded-[var(--r-lg)] border border-[var(--line-strong)] bg-[var(--surface)] p-7 shadow-[var(--shadow-sm)] sm:p-11"
+          className="relative isolate mt-6 overflow-hidden rounded-[var(--r-lg)] border border-[var(--line-strong)] bg-[var(--surface)] p-7 shadow-[var(--shadow-sm)] sm:p-10"
         >
           <span
             aria-hidden="true"
-            className="pointer-events-none absolute inset-x-0 top-0 h-[3px]"
+            className="pointer-events-none absolute inset-x-0 top-0 h-[2px]"
             style={{ background: categoryMeta.accent }}
           />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -top-24 -left-16 h-80 w-80 rounded-full opacity-70 blur-3xl"
-            style={{
-              background:
-                'radial-gradient(circle, color-mix(in srgb, var(--card-accent) 26%, transparent), transparent 70%)',
-            }}
-          />
-          <span
-            aria-hidden="true"
-            className="pointer-events-none absolute -top-4 right-6 select-none font-display text-[6rem] font-extrabold leading-none tracking-[-0.05em] opacity-[0.1] sm:text-[8.5rem]"
-            style={{ color: categoryMeta.accent }}
-          >
-            {formatIndex(project.displayOrder)}
-          </span>
 
           <div className="relative z-10">
             <div className="flex flex-wrap items-center gap-3">
+              <span className="font-mono text-xs font-semibold text-[var(--accent)]">
+                {formatIndex(project.displayOrder)}
+              </span>
               <Badge variant={statusMeta.variant}>
                 <StatusIcon className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>{statusMeta.label}</span>
@@ -281,7 +269,7 @@ export function ProjectDetailsPage() {
                         src={shot.src}
                         alt={shot.alt}
                         loading="lazy"
-                        className="h-auto w-full object-cover"
+                        className="aspect-[16/10] w-full object-cover"
                       />
                       {shot.caption && (
                         <figcaption className="px-4 py-2 font-mono text-xs text-[var(--ink-muted)]">

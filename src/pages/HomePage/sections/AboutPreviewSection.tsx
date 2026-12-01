@@ -8,7 +8,7 @@ import { PROFILE } from '../../../data/profile';
 
 export function AboutPreviewSection() {
   return (
-    <section className="border-b border-[var(--line)] bg-[var(--surface)]/35 py-20 sm:py-28">
+    <section className="border-b border-[var(--line)] bg-[var(--surface)]/30 py-16 sm:py-24">
       <Container>
         <SectionHeading
           index="02"

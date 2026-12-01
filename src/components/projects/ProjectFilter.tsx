@@ -21,7 +21,7 @@ export function ProjectFilter({ selected, onChange }: ProjectFilterProps) {
     <div
       role="group"
       aria-label="Filter projects by category"
-      className="inline-flex flex-wrap gap-1.5 rounded-2xl border border-[var(--line-strong)] bg-[var(--surface)] p-1.5"
+      className="inline-flex flex-wrap gap-1.5 rounded-[var(--r-md)] border border-[var(--line-strong)] bg-[var(--surface)] p-1.5"
     >
       {FILTER_OPTIONS.map((option) => {
         const isActive = selected === option.value;
@@ -31,7 +31,7 @@ export function ProjectFilter({ selected, onChange }: ProjectFilterProps) {
             type="button"
             aria-pressed={isActive}
             onClick={() => onChange(option.value)}
-            className={`relative rounded-xl px-4 py-2 font-display text-sm font-semibold transition-colors ${
+            className={`relative min-h-11 cursor-pointer rounded-[var(--r-sm)] px-4 py-2 font-display text-sm font-semibold transition-colors sm:min-h-9 ${
               isActive
                 ? 'text-white'
                 : 'text-[var(--ink-muted)] hover:text-[var(--ink)]'
@@ -41,7 +41,7 @@ export function ProjectFilter({ selected, onChange }: ProjectFilterProps) {
               <m.span
                 layoutId="project-filter-pill"
                 aria-hidden="true"
-                className="absolute inset-0 -z-10 rounded-xl bg-[var(--accent)] shadow-[0_6px_22px_var(--accent-glow)]"
+                className="absolute inset-0 -z-10 rounded-[var(--r-sm)] bg-[var(--accent)]"
                 transition={{ type: 'spring', stiffness: 420, damping: 32 }}
               />
             )}

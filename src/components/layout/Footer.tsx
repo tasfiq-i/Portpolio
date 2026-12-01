@@ -15,25 +15,13 @@ export function Footer() {
     : PROFILE.name;
 
   return (
-    <footer className="relative isolate overflow-hidden border-t border-[var(--line)] bg-[var(--surface)]/50">
-      <div
-        aria-hidden="true"
-        className="grid-bg pointer-events-none absolute inset-0 opacity-60 [mask-image:radial-gradient(ellipse_75%_65%_at_50%_0%,#000_25%,transparent_80%)]"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-32 left-1/2 h-80 w-[38rem] -translate-x-1/2 rounded-full blur-3xl"
-        style={{
-          background: 'radial-gradient(circle, var(--accent-glow), transparent 70%)',
-        }}
-      />
-
-      <Container className="py-20 sm:py-28">
+    <footer className="border-t border-[var(--line)] bg-[var(--surface)]/45">
+      <Container className="py-16 sm:py-20">
         <div className="max-w-3xl">
           <Reveal>
             <div className="flex flex-wrap items-center gap-3">
               {PROFILE.availability.openToJobs && (
-                <span className="inline-flex items-center gap-2 rounded-full border border-[var(--line-strong)] bg-[var(--surface)] px-3 py-1 font-mono text-[0.7rem] tracking-[0.14em] text-[var(--ink-muted)] uppercase">
+                <span className="inline-flex items-center gap-2 rounded-[var(--r-sm)] border border-[var(--line-strong)] bg-[var(--surface)] px-3 py-1 font-mono text-xs tracking-[0.08em] text-[var(--ink-muted)] uppercase">
                   <span className="pulse-dot" aria-hidden="true" />
                   <span>Open to engineering roles</span>
                 </span>
@@ -50,19 +38,19 @@ export function Footer() {
             as="h2"
             text="Let’s build something"
             accent="reliable."
-            className="mt-6 font-display text-display text-[var(--ink)]"
+            className="mt-5 font-display text-display text-[var(--ink)]"
           />
 
-          <Reveal delay={0.15}>
-            <p className="mt-5 max-w-[54ch] text-base leading-relaxed text-[var(--ink-muted)] sm:text-lg">
+          <Reveal delay={0.12}>
+            <p className="mt-4 max-w-[54ch] text-base leading-relaxed text-[var(--ink-muted)] sm:text-lg">
               Looking for a Junior Full Stack Software Engineer or help with a
               React, TypeScript, C#, ASP.NET Core, or SQL Server project? Reach
               out through verified contact channels.
             </p>
           </Reveal>
 
-          <Reveal delay={0.25}>
-            <div className="mt-8 flex flex-wrap items-center gap-3">
+          <Reveal delay={0.2}>
+            <div className="mt-7 flex flex-wrap items-center gap-3">
               <Button to="/contact" variant="primary">
                 <span>Get in Touch</span>
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -80,13 +68,13 @@ export function Footer() {
           </Reveal>
         </div>
 
-        <div className="mt-20 flex flex-col gap-6 border-t border-[var(--line)] pt-8 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-14 flex flex-col gap-6 border-t border-[var(--line)] pt-8 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <p className="font-display text-base font-bold text-[var(--ink)]">
               {brandName}
               <span className="serif-accent text-[var(--accent)]">.</span>
             </p>
-            <p className="mt-1 font-mono   text-xs text-[var(--ink-faint)]">
+            <p className="mt-1 font-mono text-xs text-[var(--ink-faint)]">
               {PROFILE.title} &middot; {PROFILE.location} &middot; &copy;{' '}
               {currentYear}
             </p>

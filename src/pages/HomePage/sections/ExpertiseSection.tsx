@@ -9,11 +9,11 @@ const SERVICE_ICONS = [Code2, Database, Wrench];
 
 export function ExpertiseSection() {
   return (
-    <section className="py-20 sm:py-28">
+    <section className="py-16 sm:py-24">
       <Container>
         <SectionHeading
           index="05"
-          eyebrow="Services (Draft)"
+          eyebrow="Capabilities"
           title="How I can"
           accent="help."
           subtitle="Areas aligned with my current project stack. Specific project scope and timelines are discussed per inquiry."

@@ -32,7 +32,7 @@ const STACK_GROUPS = [
 
 export function TechStackSection() {
   return (
-    <section className="border-b border-[var(--line)] py-20 sm:py-28">
+    <section className="border-b border-[var(--line)] py-16 sm:py-24">
       <Container>
         <SectionHeading
           index="03"
